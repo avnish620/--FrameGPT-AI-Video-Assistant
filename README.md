@@ -309,7 +309,7 @@ B.Tech – Electronics and Instrumentation Engineering(EIE)
 
 GitHub: [avnish620](https://github.com/avnish620)
 
-Project: [FrameGPT – AI Video Assistant](https://github.com/avnish620/FrameGPT---AI-Video-Assistant)
+Project: [FrameGPT – AI Video Assistant](https://github.com/avnish620/--FrameGPT-AI-Video-Assistant)
 
 ---
 
