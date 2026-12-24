@@ -1,5 +1,4 @@
 # 🎬 FrameGPT – AI Video Assistant
-Drive Link :- https://drive.google.com/drive/folders/1vrD1SC8ivwLFVQwm7FeF0nlcdapgSY-Q
 ### Your Videos. Your Meetings. Your AI Assistant.
 
 FrameGPT is an AI-powered video and meeting assistant that transforms YouTube videos, audio recordings, and video files into searchable, intelligent knowledge sources.
