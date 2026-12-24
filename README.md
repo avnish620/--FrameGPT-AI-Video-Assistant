@@ -303,13 +303,13 @@ It combines speech recognition, vector embeddings, semantic search, and LLM-powe
 
 ## 👨‍💻 Author
 
-**Ayush Raj**
+**Avnish Kumar**
 
-B.Tech – Computer Science & Engineering (Data Science)
+B.Tech – Electronics and Instrumentation Engineering(EIE)
 
-GitHub: [Ayushrajstdnt](https://github.com/Ayushrajstdnt)
+GitHub: [avnish620](https://github.com/avnish620)
 
-Project: [FrameGPT – AI Video Assistant](https://github.com/Ayushrajstdnt/FrameGPT---AI-Video-Assistant)
+Project: [FrameGPT – AI Video Assistant](https://github.com/avnish620/FrameGPT---AI-Video-Assistant)
 
 ---
 
